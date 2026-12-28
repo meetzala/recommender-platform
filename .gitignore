@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+.python-version
+
+# Virtualenv
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data / models
+*.pkl
+*.bin
+*.onnx
+data/
+logs/
+models/
+feature_store/
+
+# Large files
+*.zip
+*.tar.gz
+
+# Local config
+.env
